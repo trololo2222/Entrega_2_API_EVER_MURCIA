@@ -1,0 +1,35 @@
+.species-header {
+  margin-bottom: 18px;
+}
+
+.species-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.species-button {
+  min-height: 46px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.14);
+  color: #f6fbff;
+  font-weight: 850;
+  background: rgba(255,255,255,0.08);
+  cursor: pointer;
+  transition: transform 0.22s ease, background 0.22s ease, color 0.22s ease;
+}
+
+.species-button:hover,
+.species-button.active {
+  transform: translateY(-3px);
+  color: #061018;
+  background: linear-gradient(135deg, #64ff9d, #22d3ee);
+}
+
+@media (max-width: 560px) {
+  .species-button {
+    width: 100%;
+  }
+}

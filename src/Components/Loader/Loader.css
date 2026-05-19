@@ -1,0 +1,25 @@
+.loader-container {
+  min-height: 260px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: #b5c8d8;
+}
+
+.loader-portal {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: conic-gradient(#64ff9d, #22d3ee, #f8e16c, #64ff9d);
+  box-shadow: 0 0 45px rgba(100,255,157,0.36);
+  animation: spin 0.85s linear infinite;
+}
+
+.loader-container p {
+  margin: 10px 0 0;
+  font-weight: 700;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

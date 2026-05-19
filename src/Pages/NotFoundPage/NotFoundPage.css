@@ -1,0 +1,46 @@
+.notfound-container {
+  min-height: calc(100vh - 235px);
+  display: grid;
+  place-items: center;
+  padding: 40px 16px;
+}
+
+.notfound-content {
+  max-width: 520px;
+  width: 100%;
+  padding: 34px;
+  text-align: center;
+  border-radius: 30px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.13);
+  box-shadow: 0 24px 70px rgba(0,0,0,0.30);
+}
+
+.notfound-portal {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 20px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #061018;
+  font-size: 2.5rem;
+  font-weight: 950;
+  background: conic-gradient(from 120deg, #64ff9d, #22d3ee, #f8e16c, #64ff9d);
+  box-shadow: 0 0 70px rgba(100,255,157,0.28);
+  animation: portal404 5s linear infinite;
+}
+
+.notfound-content h1 {
+  color: #f6fbff;
+  margin: 0 0 10px;
+}
+
+.notfound-content p {
+  color: #b5c8d8;
+  margin-bottom: 22px;
+}
+
+@keyframes portal404 {
+  to { transform: rotate(360deg); }
+}
